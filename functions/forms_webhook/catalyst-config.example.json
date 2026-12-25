@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "forms_webhook",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "FORMS_KEY": "replace-me",
+      "READ_KEY": "replace-me-too"
+    }
+  },
+  "execution": { "main": "index.js" }
+}
